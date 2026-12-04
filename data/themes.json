@@ -44,6 +44,28 @@
     "dark": ["#050507", "#0e0e11", "#8b75f0", "#fafafa"]
   },
   {
+    "id": "manipulators",
+    "name": "Manipulators",
+    "kind": "product",
+    "note": "Acid lime on near-black, motion explainers of marketmaker.cc",
+    "note_ru": "Кислотный лайм на почти черном, сайты-объяснения marketmaker.cc",
+    "style": {
+      "font": "'Space Grotesk Variable', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif",
+      "fontDisplay": "'Space Grotesk Variable', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif",
+      "fontMono": "'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "fontNum": "'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "displayWeight": 700,
+      "displayTracking": "-0.04em",
+      "displayTransform": "none",
+      "radiusCard": 16,
+      "radiusControl": 12,
+      "radiusButton": 999,
+      "space": 4
+    },
+    "light": ["#f4f5f1", "#ffffff", "#4a7a00", "#0f1417"],
+    "dark": ["#07080a", "#0d0f12", "#c6ff3d", "#e9edf0"]
+  },
+  {
     "id": "reforms",
     "name": "Reforms",
     "kind": "product",

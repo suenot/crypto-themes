@@ -2,6 +2,7 @@ import { createEffect, createMemo, createSignal, For, onCleanup, onMount, Show, 
 import themeData from '../../data/themes.json';
 import type { Theme } from '../../data/catalog';
 import { accentInk, contrast, cssFile, tailwindConfig, themeJson, type Mode } from './lib/formats';
+import { version } from '../../package.json';
 
 const REPO_URL = 'https://github.com/suenot/crypto-themes';
 const LOGOS = 'https://logos.marketmaker.cc';
@@ -364,7 +365,7 @@ function App() {
 
       <footer class="foot wrap">
         <p>Exchange names and palettes belong to their owners and are shown only to identify the listed platforms.</p>
-        <div><a href="https://marketmaker.cc" target="_blank" rel="noopener noreferrer">marketmaker.cc</a><a href="https://logos.marketmaker.cc" target="_blank" rel="noopener noreferrer">logos</a><a href={REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <div><a href="https://marketmaker.cc" target="_blank" rel="noopener noreferrer">marketmaker.cc</a><a href="https://logos.marketmaker.cc" target="_blank" rel="noopener noreferrer">logos</a><a href={REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a><span>v{version}</span></div>
       </footer>
     </>
   );

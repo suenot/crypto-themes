@@ -5,9 +5,9 @@ import themes from './themes.json';
 
 const iconsCatalog = new URL('../../icons/data/exchanges.json', import.meta.url);
 
-test('lists the nine themes in source order with unique slug IDs', () => {
+test('lists the ten themes in source order with unique slug IDs', () => {
   const ids = themes.map(theme => theme.id);
-  expect(ids).toEqual(['marketmaker', 'warehouse', 'reforms', 'claude', 'codex', 'binance', 'bybit', 'tinvest', 'cscalp']);
+  expect(ids).toEqual(['marketmaker', 'warehouse', 'manipulators', 'reforms', 'claude', 'codex', 'binance', 'bybit', 'tinvest', 'cscalp']);
   expect(new Set(ids).size).toBe(ids.length);
   for (const id of ids) expect(id).toMatch(/^[a-z0-9]+$/);
 });

@@ -25,7 +25,7 @@ Use Bun 1.3 or later and Node.js 22 for the Vite tooling. The build writes the s
 | `radiusCard`, `radiusControl`, `radiusButton` | `--r-card`, `--r-ctl`, `--r-btn` | Corner radii in px, 999 is a pill |
 | `space` | `--space` | Base spacing step in px; use multiples of it for padding and gaps |
 
-The site loads Geist, Inter, IBM Plex Sans, Roboto and Source Serif 4 through `@fontsource-variable`. An app that uses a theme must load the fonts named in its stacks.
+The site loads Geist, Inter, IBM Plex Sans, Roboto, Source Serif 4, Space Grotesk and JetBrains Mono through `@fontsource-variable`. An app that uses a theme must load the fonts named in its stacks.
 
 | Endpoint | Contents |
 | --- | --- |
