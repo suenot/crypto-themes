@@ -42,8 +42,18 @@ export function cssVars(theme: Theme, mode: Mode = 'dark'): string {
     `  --accent: ${accent};`,
     `  --accent-ink: ${accentInk(accent)};`,
     `  --text: ${text};`,
+    ...terminalColorLines(theme, mode),
     '}',
   ].join('\n');
+}
+
+const kebab = (key: string) => key.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
+
+/** --muted, --border, --raised, ... of a terminal theme, for one mode. */
+function terminalColorLines(theme: Theme, mode: Mode): string[] {
+  const colors = theme.terminal?.[mode];
+  if (!colors) return [];
+  return Object.entries(colors).map(([key, value]) => `  --${kebab(key)}: ${value};`);
 }
 
 const px = (value: number) => (value >= 999 ? '999px' : `${value}px`);
@@ -64,8 +74,24 @@ export function cssTokens(theme: Theme): string {
     `  --r-ctl: ${px(s.radiusControl)};`,
     `  --r-btn: ${px(s.radiusButton)};`,
     `  --space: ${s.space}px;`,
+    ...terminalStyleLines(theme),
     '}',
   ].join('\n');
+}
+
+/** Window chrome of a terminal theme as CSS variables; the book and tape styles stay in the JSON. */
+function terminalStyleLines(theme: Theme): string[] {
+  const t = theme.terminal?.style;
+  if (!t) return [];
+  return [
+    `  --r-window: ${t.radiusWindow}px;`,
+    `  --window-header-h: ${t.headerHeight}px;`,
+    `  --window-pad: ${t.windowPadding}px;`,
+    `  --window-border-w: ${t.windowBorder ? 1 : 0}px;`,
+    `  --window-shadow: ${t.shadow ? 'var(--window-shadow-on, 0 8px 32px rgb(0 0 0 / 0.2))' : 'none'};`,
+    `  --row-h: ${t.rowHeight}px;`,
+    ...(t.rowFont ? [`  --row-font: ${t.rowFont}px;`] : []),
+  ];
 }
 
 /** Stylesheet: tokens, then light, then dark. */

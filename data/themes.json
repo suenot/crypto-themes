@@ -228,5 +228,289 @@
     },
     "light": ["#e9e9e9", "#ffffff", "#f29200", "#141414"],
     "dark": ["#000000", "#0e0e0e", "#ff9e1b", "#e6e6e6"]
+  },
+  {
+    "id": "graphite",
+    "name": "Graphite",
+    "kind": "terminal",
+    "note": "The Profitmaker terminal default: graphite windows, green up and red down",
+    "note_ru": "Тема терминала Profitmaker по умолчанию: графитовые окна, зеленый рост и красное падение",
+    "style": {
+      "font": "'Geist Variable', ui-sans-serif, system-ui, sans-serif",
+      "fontDisplay": "'Geist Variable', ui-sans-serif, system-ui, sans-serif",
+      "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "fontNum": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+      "displayWeight": 600,
+      "displayTracking": "-0.01em",
+      "displayTransform": "none",
+      "radiusCard": 8,
+      "radiusControl": 8,
+      "radiusButton": 8,
+      "space": 4
+    },
+    "light": ["#f8fafb", "#ffffff", "#0b111d", "#0b111d"],
+    "dark": ["#181b20", "#22262f", "#f8fafc", "#f8fafc"],
+    "terminal": {
+      "style": {
+        "radiusWindow": 8,
+        "headerHeight": 40,
+        "windowPadding": 12,
+        "windowBorder": true,
+        "shadow": true,
+        "book": "classic",
+        "tape": "classic",
+        "rowHeight": 24
+      },
+      "light": {
+        "muted": "#303a50",
+        "border": "#dee6ed",
+        "raised": "#f2f5f8",
+        "positive": "#19c273",
+        "negative": "#e63d48",
+        "accentText": "#303a50",
+        "chartGrid": "#e7ebef"
+      },
+      "dark": {
+        "muted": "#b6bfc9",
+        "border": "#323b4d",
+        "raised": "#1d2635",
+        "positive": "#19c273",
+        "negative": "#e63d48",
+        "accentText": "#b6bfc9",
+        "chartGrid": "#2b303b",
+        "window": "#1e2230f2"
+      }
+    }
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "kind": "terminal",
+    "note": "Black windows without borders and a blue accent, dense book bars",
+    "note_ru": "Черные окна без рамок и синий акцент, плотные полосы стакана",
+    "style": {
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "fontNum": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "displayWeight": 600,
+      "displayTracking": "-0.01em",
+      "displayTransform": "none",
+      "radiusCard": 4,
+      "radiusControl": 4,
+      "radiusButton": 4,
+      "space": 4
+    },
+    "light": ["#ebebeb", "#ffffff", "#2962ff", "#000000"],
+    "dark": ["#212121", "#000000", "#2962ff", "#dbdbdb"],
+    "terminal": {
+      "style": {
+        "radiusWindow": 8,
+        "headerHeight": 32,
+        "windowPadding": 4,
+        "windowBorder": false,
+        "shadow": false,
+        "book": "bars",
+        "tape": "plain",
+        "rowHeight": 20
+      },
+      "light": {
+        "muted": "#707070",
+        "border": "#ebebeb",
+        "raised": "#f2f2f2",
+        "positive": "#1d9581",
+        "negative": "#f0192b",
+        "accentText": "#0044ff",
+        "chartGrid": "#f2f2f2",
+        "windowHeader": "#ffffff"
+      },
+      "dark": {
+        "muted": "#8c8c8c",
+        "border": "#454545",
+        "raised": "#303030",
+        "positive": "#22aa94",
+        "negative": "#f23645",
+        "accentText": "#5280ff",
+        "chartGrid": "#1a1a1a",
+        "windowHeader": "#000000"
+      }
+    }
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "kind": "terminal",
+    "note": "Deep navy and gold, flat windows",
+    "note_ru": "Глубокий синий и золото, плоские окна",
+    "style": {
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "fontNum": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "displayWeight": 600,
+      "displayTracking": "-0.01em",
+      "displayTransform": "none",
+      "radiusCard": 8,
+      "radiusControl": 8,
+      "radiusButton": 8,
+      "space": 4
+    },
+    "light": ["#f6f4ee", "#ffffff", "#f9c310", "#12161c"],
+    "dark": ["#0a0d0f", "#181a20", "#fcd436", "#ebedf0"],
+    "terminal": {
+      "style": {
+        "radiusWindow": 8,
+        "headerHeight": 40,
+        "windowPadding": 4,
+        "windowBorder": false,
+        "shadow": false,
+        "book": "bars",
+        "tape": "plain",
+        "rowHeight": 20
+      },
+      "light": {
+        "muted": "#636974",
+        "border": "#e3ded3",
+        "raised": "#eeebe2",
+        "positive": "#218760",
+        "negative": "#d21e36",
+        "accentText": "#9b6f08",
+        "chartGrid": "#eeeae2",
+        "windowHeader": "#ffffff"
+      },
+      "dark": {
+        "muted": "#929aa5",
+        "border": "#333b47",
+        "raised": "#212731",
+        "positive": "#2ebd86",
+        "negative": "#f6465d",
+        "accentText": "#efba0b",
+        "chartGrid": "#212731",
+        "windowHeader": "#181a20"
+      }
+    }
+  },
+  {
+    "id": "dusk",
+    "name": "Dusk",
+    "kind": "terminal",
+    "note": "Near-black with violet, sharp corners and monospaced numbers",
+    "note_ru": "Почти черный с фиолетовым, острые углы и моноширинные цифры",
+    "style": {
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "fontNum": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "displayWeight": 600,
+      "displayTracking": "-0.01em",
+      "displayTransform": "none",
+      "radiusCard": 2,
+      "radiusControl": 2,
+      "radiusButton": 2,
+      "space": 4
+    },
+    "light": ["#f6f6f8", "#ffffff", "#7032f5", "#0c0c12"],
+    "dark": ["#050506", "#0e0e10", "#7032f5", "#ffffff"],
+    "terminal": {
+      "style": {
+        "radiusWindow": 2,
+        "headerHeight": 28,
+        "windowPadding": 4,
+        "windowBorder": true,
+        "shadow": false,
+        "book": "bars",
+        "tape": "plain",
+        "rowHeight": 18
+      },
+      "light": {
+        "muted": "#676879",
+        "border": "#e0e0e6",
+        "raised": "#eeeef2",
+        "positive": "#089158",
+        "negative": "#dc1836",
+        "accentText": "#5b25d0",
+        "chartGrid": "#ebebf0",
+        "windowHeader": "#f0f0f4",
+        "bookAsk": "#e0294f2e",
+        "bookBid": "#0f8a522e"
+      },
+      "dark": {
+        "muted": "#84859a",
+        "border": "#2a2a32",
+        "raised": "#1a1a1e",
+        "positive": "#00db80",
+        "negative": "#ff3d5a",
+        "accentText": "#a077f9",
+        "chartGrid": "#151519",
+        "windowHeader": "#131316",
+        "bookAsk": "#f5395e3d",
+        "bookBid": "#149e613d"
+      }
+    }
+  },
+  {
+    "id": "ladder",
+    "name": "Ladder",
+    "kind": "terminal",
+    "note": "Scalping ladder look: square windows, thin headers, colored book zones",
+    "note_ru": "Вид скальперской лестницы: квадратные окна, тонкие шапки, цветные зоны стакана",
+    "style": {
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+      "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "fontNum": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+      "displayWeight": 600,
+      "displayTracking": "-0.01em",
+      "displayTransform": "none",
+      "radiusCard": 0,
+      "radiusControl": 0,
+      "radiusButton": 0,
+      "space": 4
+    },
+    "light": ["#f5f5f5", "#fcfcfc", "#201843", "#121212"],
+    "dark": ["#131425", "#18172c", "#496be4", "#e6e6f0"],
+    "terminal": {
+      "style": {
+        "radiusWindow": 0,
+        "headerHeight": 20,
+        "windowPadding": 0,
+        "windowBorder": true,
+        "shadow": false,
+        "rowFont": 11,
+        "book": "ladder",
+        "tape": "tinted",
+        "rowHeight": 16
+      },
+      "light": {
+        "muted": "#6b6b6b",
+        "border": "#d4d4d4",
+        "raised": "#f0f0f0",
+        "positive": "#298e41",
+        "negative": "#d52a3b",
+        "accentText": "#362970",
+        "chartGrid": "#ededed",
+        "windowHeader": "#201843",
+        "windowHeaderText": "#ffffff",
+        "windowHeaderMuted": "#ffffffb3",
+        "bookAsk": "#facfc9",
+        "bookBid": "#cdf0d0",
+        "bookVolume": "#ffa400",
+        "bookAskText": "#121212",
+        "bookBidText": "#121212"
+      },
+      "dark": {
+        "muted": "#8b8ca7",
+        "border": "#2b2c46",
+        "raised": "#202137",
+        "positive": "#1fb79b",
+        "negative": "#df437a",
+        "accentText": "#7a92eb",
+        "chartGrid": "#191a2e",
+        "windowHeader": "#191a2e",
+        "bookAsk": "#df437a29",
+        "bookBid": "#1fb79b29",
+        "bookVolume": "#ffa1008c"
+      }
+    }
   }
 ]

@@ -4,6 +4,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follo
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-19
+
+### Added
+- Terminal themes (#1): a third kind, `terminal`, for window looks of trading terminals, with an optional `terminal` block: extra colors per mode (secondary text, borders, raised controls, price up and down, the accent as text, chart grid, window and header fills, order book fills) and window chrome (radius, header height, padding, border, shadow, row height and font, order book and tape style). The stylesheets emit them as CSS variables; other themes are unchanged.
+- Five terminal themes from the Profitmaker terminal: Graphite (its default), Onyx, Gold, Dusk and Ladder. Gold and Dusk get new light palettes.
+- The site filters terminal themes.
+
 ## [0.2.0] - 2026-12-04
 
 ### Added
