@@ -200,7 +200,7 @@ function App() {
   });
 
   const labels = ['bg', 'surface', 'accent', 'text'] as const;
-  const kinds: [Kind, string][] = [['all', 'All'], ['exchange', 'Exchanges'], ['product', 'Products']];
+  const kinds: [Kind, string][] = [['all', 'All'], ['exchange', 'Exchanges'], ['product', 'Products'], ['terminal', 'Terminals']];
   const formats: [Format, string][] = [['css', 'CSS'], ['json', 'JSON'], ['tailwind', 'Tailwind']];
 
   return (
@@ -240,7 +240,7 @@ function App() {
             <div class="hero-text">
               <p class="host mono" aria-hidden="true">themes.marketmaker.cc</p>
               <p class="path mono" aria-hidden="true"><span class="path-fixed">/css/</span><span class="path-slot">{typed()}</span><span class="caret" /></p>
-              <p class="lede">Exchange and product themes in one catalog: colors, fonts, corner radii and spacing. Preview each, then copy the CSS variables, JSON or Tailwind config. The light and dark switch in the header changes every preview.</p>
+              <p class="lede">Exchange, product and terminal themes in one catalog: colors, fonts, corner radii and spacing. Preview each, then copy the CSS variables, JSON or Tailwind config. The light and dark switch in the header changes every preview.</p>
               <div class="cta">
                 <a class="btn btn--primary" href="#browse">Browse themes</a>
                 <a class="btn btn--ghost" href={REPO_URL} target="_blank" rel="noopener noreferrer">View on GitHub</a>

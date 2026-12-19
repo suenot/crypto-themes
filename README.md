@@ -1,6 +1,6 @@
 # Crypto Themes
 
-A catalog of UI themes for exchanges and products at [themes.marketmaker.cc](https://themes.marketmaker.cc). A theme is a full token set: light and dark colors, fonts, display type, corner radii and spacing. This catalog is the single source of truth for the themes. The agent app (`trading/agent`) links `/css/all.css`, reads `/index/themes.json` and derives its other tokens from the four colors; it keeps no theme data of its own.
+A catalog of UI themes for exchanges, products and trading terminals at [themes.marketmaker.cc](https://themes.marketmaker.cc). A theme is a full token set: light and dark colors, fonts, display type, corner radii and spacing. This catalog is the single source of truth for the themes. The agent app (`trading/agent`) links `/css/all.css`, reads `/index/themes.json` and derives its other tokens from the four colors; it keeps no theme data of its own.
 
 ## Get started
 
@@ -34,6 +34,22 @@ The site loads Geist, Inter, IBM Plex Sans, Roboto, Source Serif 4, Space Grotes
 | `/css/all.css` | CSS variables for every theme in catalog order |
 
 All catalog endpoints allow cross-origin requests with `Access-Control-Allow-Origin: *`. Select a theme with `data-theme="<id>"` on the root element and set `data-mode="dark"` to use its dark colors.
+
+### Terminal themes
+
+Themes of kind `terminal` (Graphite, Onyx, Gold, Dusk, Ladder) are window looks for trading terminals such as Profitmaker. They carry a `terminal` block on top of the usual tokens:
+
+| Field | CSS variable | Meaning |
+| --- | --- | --- |
+| `terminal.style.radiusWindow`, `headerHeight`, `windowPadding` | `--r-window`, `--window-header-h`, `--window-pad` | Window corner radius, header height and body padding in px |
+| `terminal.style.windowBorder`, `shadow` | `--window-border-w`, `--window-shadow` | Border width (0 or 1px) and shadow (`none` or a soft drop shadow) |
+| `terminal.style.rowHeight`, `rowFont` | `--row-h`, `--row-font` | Row height and text size of order books and tapes |
+| `terminal.style.book`, `tape` | none (JSON only) | Order book style (`classic`, `bars`, `ladder`) and tape style (`classic`, `plain`, `tinted`) |
+| `terminal.light` / `terminal.dark`: `muted`, `border`, `raised`, `positive`, `negative`, `accentText`, `chartGrid` | `--muted`, `--border`, `--raised`, `--positive`, `--negative`, `--accent-text`, `--chart-grid` | Secondary text, borders, controls on the background, price up and down, the accent as text, chart grid |
+| optional: `window`, `windowHeader`, `windowHeaderText`, `windowHeaderMuted` | `--window`, `--window-header`, `--window-header-text`, `--window-header-muted` | Window fill and header colors when they differ from `surface` and the text colors |
+| optional: `bookAsk`, `bookBid`, `bookVolume`, `bookAskText`, `bookBidText` | `--book-ask`, `--book-bid`, `--book-volume`, `--book-ask-text`, `--book-bid-text` | Order book fills (depth bars or ladder zones), the volume bar and side text colors |
+
+Colors are `#rrggbb` or `#rrggbbaa`. An app falls back to its own derived values for an optional color a theme leaves out. Themes of other kinds have no `terminal` block.
 
 To add a theme, edit `data/themes.json`, update the expected IDs in `data/themes.test.ts`, and run `bun test`.
 
