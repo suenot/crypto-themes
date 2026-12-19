@@ -236,8 +236,8 @@
     "note": "The Profitmaker terminal default: graphite windows, green up and red down",
     "note_ru": "Тема терминала Profitmaker по умолчанию: графитовые окна, зеленый рост и красное падение",
     "style": {
-      "font": "'Geist Variable', ui-sans-serif, system-ui, sans-serif",
-      "fontDisplay": "'Geist Variable', ui-sans-serif, system-ui, sans-serif",
+      "font": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontDisplay": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
       "fontMono": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
       "fontNum": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
       "displayWeight": 600,
