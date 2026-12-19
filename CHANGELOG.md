@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follo
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-20
+
+### Fixed
+- Graphite (#3) uses the system UI font for text and headings, as the Profitmaker terminal draws its default palette; Geist stays an opt-in font in the terminal's appearance settings. Numbers keep their monospace stack.
+
 ## [0.3.0] - 2026-12-19
 
 ### Added
