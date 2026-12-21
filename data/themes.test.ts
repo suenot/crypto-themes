@@ -71,6 +71,77 @@ test('gives every terminal theme full extra colors and window chrome, and only t
   }
 });
 
+// WCAG relative luminance; a color with alpha is laid over `under` first.
+const rgb = (hex: string, under?: number[]): number[] => {
+  const c = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
+  if (hex.length === 9 && under) {
+    const a = parseInt(hex.slice(7, 9), 16) / 255;
+    return c.map((v, i) => v * a + under[i]! * (1 - a));
+  }
+  return c;
+};
+const lum = ([r, g, b]: number[]) => {
+  const ch = (v: number) => {
+    const s = v / 255;
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * ch(r!) + 0.7152 * ch(g!) + 0.0722 * ch(b!);
+};
+const contrast = (a: number[], b: number[]) => {
+  const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (hi! + 0.05) / (lo! + 0.05);
+};
+
+test('sets in dark mode every optional color that light mode sets', () => {
+  // The dark block only adds to the light one: a color set in light alone leaks into dark mode.
+  const leaks: string[] = [];
+  for (const theme of themes as Theme[]) {
+    if (!theme.terminal) continue;
+    for (const key of Object.keys(theme.terminal.light)) if (!(key in theme.terminal.dark)) leaks.push(`${theme.id}.${key}`);
+  }
+  expect(leaks).toEqual([]);
+});
+
+test('keeps text, prices and book numbers readable on the window in both modes', () => {
+  const low: string[] = [];
+  for (const theme of themes as Theme[]) {
+    for (const mode of ['light', 'dark'] as const) {
+      const [bgHex, surfaceHex, , textHex] = theme[mode];
+      const bg = rgb(bgHex);
+      const t = theme.terminal?.[mode];
+      const win = rgb(t?.window ?? surfaceHex, bg);
+      const check = (what: string, hex: string, on: number[], min: number) => {
+        const ratio = contrast(rgb(hex, on), on);
+        if (ratio < min) low.push(`${theme.id} ${mode} ${what} ${ratio.toFixed(2)} < ${min}`);
+      };
+      check('text on bg', textHex, bg, 4.5);
+      check('text on window', textHex, win, 4.5);
+      if (!t) continue;
+      check('muted', t.muted, win, 3);
+      check('positive', t.positive, win, 3);
+      check('negative', t.negative, win, 3);
+      check('book ask text', t.bookAskText ?? t.negative, win, 3);
+      check('book bid text', t.bookBidText ?? t.positive, win, 3);
+      const header = rgb(t.windowHeader ?? surfaceHex, bg);
+      check('header text', t.windowHeaderText ?? textHex, header, 4.5);
+    }
+  }
+  expect(low).toEqual([]);
+});
+
+test('draws a border that differs from the background where windows have one', () => {
+  const faint: string[] = [];
+  for (const theme of themes as Theme[]) {
+    if (!theme.terminal?.style.windowBorder) continue;
+    for (const mode of ['light', 'dark'] as const) {
+      const bg = rgb(theme[mode][0]);
+      const ratio = contrast(rgb(theme.terminal[mode].border, bg), bg);
+      if (ratio < 1.15) faint.push(`${theme.id} ${mode} border ${ratio.toFixed(2)}`);
+    }
+  }
+  expect(faint).toEqual([]);
+});
+
 test('writes the terminal tokens into the theme stylesheet', () => {
   const graphite = (themes as Theme[]).find(theme => theme.id === 'graphite')!;
   const css = cssFile(graphite);
