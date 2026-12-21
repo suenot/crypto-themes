@@ -265,7 +265,7 @@
         "muted": "#303a50",
         "border": "#dee6ed",
         "raised": "#f2f5f8",
-        "positive": "#19c273",
+        "positive": "#129a5a",
         "negative": "#e63d48",
         "accentText": "#303a50",
         "chartGrid": "#e7ebef"
@@ -286,8 +286,8 @@
     "id": "onyx",
     "name": "Onyx",
     "kind": "terminal",
-    "note": "Black windows without borders and a blue accent, dense book bars",
-    "note_ru": "Черные окна без рамок и синий акцент, плотные полосы стакана",
+    "note": "Black windows with thin borders and a blue accent, dense book bars",
+    "note_ru": "Черные окна с тонкими рамками и синий акцент, плотные полосы стакана",
     "style": {
       "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
       "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
@@ -308,7 +308,7 @@
         "radiusWindow": 8,
         "headerHeight": 32,
         "windowPadding": 4,
-        "windowBorder": false,
+        "windowBorder": true,
         "shadow": false,
         "book": "bars",
         "tape": "plain",
@@ -316,7 +316,7 @@
       },
       "light": {
         "muted": "#707070",
-        "border": "#ebebeb",
+        "border": "#d6d6d6",
         "raised": "#f2f2f2",
         "positive": "#1d9581",
         "negative": "#f0192b",
@@ -340,8 +340,8 @@
     "id": "gold",
     "name": "Gold",
     "kind": "terminal",
-    "note": "Deep navy and gold, flat windows",
-    "note_ru": "Глубокий синий и золото, плоские окна",
+    "note": "Deep navy and gold, flat windows with thin borders",
+    "note_ru": "Глубокий синий и золото, плоские окна с тонкими рамками",
     "style": {
       "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
       "fontDisplay": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Ubuntu, sans-serif",
@@ -362,7 +362,7 @@
         "radiusWindow": 8,
         "headerHeight": 40,
         "windowPadding": 4,
-        "windowBorder": false,
+        "windowBorder": true,
         "shadow": false,
         "book": "bars",
         "tape": "plain",
@@ -509,7 +509,11 @@
         "windowHeader": "#191a2e",
         "bookAsk": "#df437a29",
         "bookBid": "#1fb79b29",
-        "bookVolume": "#ffa1008c"
+        "bookVolume": "#ffa1008c",
+        "windowHeaderText": "#e6e6f0",
+        "windowHeaderMuted": "#e6e6f0b3",
+        "bookAskText": "#e6e6f0",
+        "bookBidText": "#e6e6f0"
       }
     }
   }

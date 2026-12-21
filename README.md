@@ -51,6 +51,12 @@ Themes of kind `terminal` (Graphite, Onyx, Gold, Dusk, Ladder) are window looks 
 
 Colors are `#rrggbb` or `#rrggbbaa`. An app falls back to its own derived values for an optional color a theme leaves out. Themes of other kinds have no `terminal` block.
 
+The dark stylesheet only adds to the light one. A color set in light mode alone would therefore stay in force in dark mode, so `terminal.dark` must set every optional color that `terminal.light` sets. `bun test` checks this, and it checks readability in both modes against the window fill:
+- text at 4.5:1 or more;
+- muted text, price up and down, and book text at 3:1 or more;
+- header text at 4.5:1 or more on the header;
+- with `windowBorder` on, a border that differs from the background (1.15:1 or more).
+
 To add a theme, edit `data/themes.json`, update the expected IDs in `data/themes.test.ts`, and run `bun test`.
 
 For a theme with a matching logo, use the original at `https://logos.marketmaker.cc/exchange-logos/<file>` or the thumbnail at `https://logos.marketmaker.cc/exchange-logos/sm/<slug>.webp`. Keep both images hosted on the logos service.

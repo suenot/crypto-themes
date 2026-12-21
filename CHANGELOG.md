@@ -4,6 +4,21 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follo
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-21
+
+### Changed
+- Gold and Onyx draw a thin border around terminal windows (#5). Onyx light uses a border color that differs from its background.
+- Graphite light uses a darker green for price up (`#129a5a`), readable on white.
+
+### Fixed
+- Ladder dark mode sets its own book text and header text colors (#5). It used to inherit the light values (`#121212`), which drew order book numbers, the scalper ladder, bubbles and clusters dark on dark.
+
+### Added
+- Tests guard both kinds of fault:
+  - every optional color set in light mode is also set in dark mode;
+  - text, muted text, price colors, book text and header text keep a minimum contrast on the window in both modes;
+  - a theme with borders has a border color that differs from its background.
+
 ## [0.3.1] - 2026-12-20
 
 ### Fixed
