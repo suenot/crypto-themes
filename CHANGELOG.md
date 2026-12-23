@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follo
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-23
+
+### Changed
+- The `marketmaker` theme follows the current marketmaker.cc style: Space Grotesk with JetBrains Mono, acid lime on near-black (light: dark green accent on warm white), cards 16px, controls 12px. It replaces Geist and graphite. Apps that use the theme must load the two new fonts.
+
 ## [0.4.0] - 2026-12-21
 
 ### Changed
